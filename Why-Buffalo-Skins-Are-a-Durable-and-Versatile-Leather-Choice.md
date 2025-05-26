@@ -127,12 +127,17 @@ If you need genuine and fine animal hides and skins, rely on Leather Hub. Becaus
 
 
 1. What is buffalo leather best used for?
+
  Belts, boots, saddles, jackets, and furniture.
 2. Is buffalo leather better than cowhide?
+
  Buffalo is thicker and more rugged; cowhide is smoother and more flexible.
 3. Can I buy buffalo hide from Leather Hub?
+
  Yes, Leather Hub offers buffalo  hides.
 4. Are buffalo skins eco-friendly?
+
  Yes, when sourced as a meat industry by-product and tanned responsibly.
 5. What’s the best thickness for buffalo leather belts?
+
  About 3.5mm to 4.5mm for optimal strength and durability.
